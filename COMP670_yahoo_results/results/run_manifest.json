@@ -1,0 +1,51 @@
+{
+  "mode": "yahoo",
+  "label": "REAL YAHOO DATA",
+  "python": "3.13.18",
+  "versions": {
+    "yfinance": "0.2.66",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.10.0",
+    "pyarrow": "23.0.1",
+    "pandas_market_calendars": "5.7.2"
+  },
+  "seed": 42,
+  "collected_at_utc": "2026-12-18T11:47:57.810785+00:00",
+  "tickers": [
+    "XLU",
+    "VPU",
+    "IDU",
+    "XLV",
+    "VHT",
+    "IYH",
+    "SPY"
+  ],
+  "model_tickers": [
+    "XLU",
+    "XLV"
+  ],
+  "target_sessions": 10,
+  "actual_sessions": 7,
+  "selected_sessions": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+  ],
+  "minimum_train_sessions": 3,
+  "one_way_cost_bps": 1.0,
+  "model_interval": "30min",
+  "intraday_adjusted": false,
+  "daily_adjusted": true,
+  "notes": [
+    "No automatic scheduler",
+    "No synthetic fallback in Yahoo mode",
+    "Daily rates are explanatory only; not prediction features"
+  ]
+}

@@ -1,0 +1,15 @@
+{"pulled_at_utc": "2026-12-18T11:47:43.169644+00:00", "ticker": "XLU", "interval": "1m", "rows": 2730, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:43.455595+00:00", "ticker": "VPU", "interval": "1m", "rows": 2046, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:43.662607+00:00", "ticker": "IDU", "interval": "1m", "rows": 790, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:43.878824+00:00", "ticker": "XLV", "interval": "1m", "rows": 2730, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:44.118770+00:00", "ticker": "VHT", "interval": "1m", "rows": 2388, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:44.371554+00:00", "ticker": "IYH", "interval": "1m", "rows": 2029, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:44.685674+00:00", "ticker": "SPY", "interval": "1m", "rows": 2730, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:44.817603+00:00", "ticker": "XLU", "interval": "1d", "rows": 127, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:44.918983+00:00", "ticker": "VPU", "interval": "1d", "rows": 127, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:45.070562+00:00", "ticker": "IDU", "interval": "1d", "rows": 127, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:45.181638+00:00", "ticker": "XLV", "interval": "1d", "rows": 127, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:45.290267+00:00", "ticker": "VHT", "interval": "1d", "rows": 127, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:45.398170+00:00", "ticker": "IYH", "interval": "1d", "rows": 127, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:45.503798+00:00", "ticker": "SPY", "interval": "1d", "rows": 127, "status": "ok"}
+{"pulled_at_utc": "2026-12-18T11:47:45.647352+00:00", "ticker": "^TNX", "interval": "1d", "rows": 128, "status": "ok"}

@@ -1,0 +1,12 @@
+REAL YAHOO DATA
+Intraday sample: 2026-12-09 to 2026-12-17, 7 sessions and 15,443 bars.
+Requested session count achieved: False.
+Median minute coverage across ETF/sessions: 89.0%.
+Daily rate analysis uses a separate six-month window; successful ETF regressions: 6.
+XLU ARIMA: net 0.000%; always-long -0.411%; last-move -0.186%; beats both in this sample: True.
+XLU Ridge: net 0.094%; always-long -0.411%; last-move -0.186%; beats both in this sample: True.
+XLU Random forest: net -0.242%; always-long -0.411%; last-move -0.186%; beats both in this sample: False.
+XLV ARIMA: net 0.072%; always-long -0.902%; last-move -1.446%; beats both in this sample: True.
+XLV Ridge: net -0.345%; always-long -0.902%; last-move -1.446%; beats both in this sample: True.
+XLV Random forest: net -0.154%; always-long -0.902%; last-move -1.446%; beats both in this sample: True.
+Short sample; no significance or durable outperformance claim is established.
